@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Card</title>
+    <style>
+        body {
+            background-color: #12161a;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px;
+        }
+        .card {
+            width: 350px;
+            height: auto;
+            background: linear-gradient(145deg, #0e1d24, #051015);
+            border: 2px solid #39ff14;
+            border-radius: 15px;
+            box-sizing: border-box;
+            display: inline-block;
+            margin: 20px;
+            width: 280px;
+            padding: 20px;
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+            text-align: center;
+            color: #ffffff;
+            padding: 20px;
+        }
+        .card-title {
+            color: #39ff14;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        .image-container {
+            width: 140px;
+            height: 140px;
+            color: #39ff14;
+            border: 2px dashed ;
+            border-radius: 50%;
+            margin: 0 auto 25px auto;
+            display: flex;
+            border-style: solid;
+            align-items: center;
+            background-color: #39ff14;
+        }
+        .image1{
+            width: 140px;
+            height: 180px;
+            border: 2px solid #39ff14;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+
+        .stats-block {
+            background-color: #3fc811;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .stat-label {
+            color: #0015b1;
+        }
+
+        .stat-value {
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <div class="card">
+        <h2 class="card-title">Four Arms</h2>
+        
+        <div class="image-container">
+            <img src="FourArms.png" class="image1">
+        </div>
+
+        <div class="stats-block">
+            <div class="stat-row">
+                <span class="stat-label">STR:</span>
+                <span class="stat-value">95</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">SPD:</span>
+                <span class="stat-value">40</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">AGI:</span>
+                <span class="stat-value">50</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="card-title">Heatblast</h2>
+
+        <div class="image-container">
+            <img src="heatblaster.png" class="image1">
+        </div>
+
+        <div class="stats-block">
+            <div class="stat-row">
+           <span class="stat-label">STR:</span> 
+           <span class="stat-value">65</span>
+        </div>
+    <div class="stat-row">
+        <span class="stat-label">SPD:</span>
+        <span class="stat-value">60</span>
+    </div>
+    <div class="stat-row">
+        <span class="stat-label">AGI:</span>
+         <span class="stat-value">65</span>
+        </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">XLR8</h2>
+  <div class="image-container">
+    <img src="xlr8.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">40</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">100</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">95</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">Diamondhead</h2>
+  <div class="image-container">
+    <img src="diamondhead.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">85</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">45</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">55</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">GreyMatter</h2>
+  <div class="image-container">
+    <img src="graymatter.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">5</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">30</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">80</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">Upgrade</h2>
+  <div class="image-container">
+    <img src="upgrade.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">55</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">50</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">70</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">Ripjaws</h2>
+  <div class="image-container">
+    <img src="ripjaws.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">70</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">75</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">70</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">Stinkfly</h2>
+  <div class="image-container">
+    <img src="stinkfly.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">45</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">75</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">85</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">Ghostfreak</h2>
+  <div class="image-container">
+    <img src="ghostfreak.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">40</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">55</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">75</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">Wildmutt</h2>
+  <div class="image-container">
+    <img src="wildmutt.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">65</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">70</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">85</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="card-title">Cannonbolt</h2>
+  <div class="image-container">
+    <img src="cannonbolt.png" class="image1">
+  </div>
+  <div class="stats-block">
+    <div class="stat-row"><span class="stat-label">STR:</span> <span class="stat-value">80</span></div>
+    <div class="stat-row"><span class="stat-label">SPD:</span> <span class="stat-value">85</span></div>
+    <div class="stat-row"><span class="stat-label">AGI:</span> <span class="stat-value">60</span></div>
+  </div>
+</div>
+</div>
+
+</body>
+</html>
